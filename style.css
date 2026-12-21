@@ -121,3 +121,4 @@ body.clear,html.clear{background:transparent}
 @media (prefers-reduced-motion:reduce){.tcount.zero{animation:none}}
 .plain{font-size:13px;color:#c9c9d1;line-height:1.45}
 .custom #ccf{flex:0 0 72px;text-align:center}
+.ends{display:flex;flex-direction:column;gap:6px;flex-shrink:0}

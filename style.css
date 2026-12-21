@@ -96,7 +96,7 @@ button.num:hover{background:rgba(255,255,255,.14)}
 @media (prefers-reduced-motion:reduce){.pop,.count.zero{animation:none}}
 /* strip */
 body.clear,html.clear{background:transparent}
-.strip{height:102px;width:100%;display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:14px;background:#0d0d0f;position:relative}
+.strip{height:102px;width:100%;display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:0 0 14px 14px;background:#0d0d0f;position:relative}
 .rd{width:44px;flex-shrink:0;display:flex;flex-direction:column;align-items:center;line-height:1}.rd span{font-size:9px;font-weight:700;letter-spacing:.08em;color:#a3a3ad}.rd b{font-size:20px;font-weight:700;margin-top:3px}
 .tiles{display:flex;gap:10px;flex:1 1 auto;min-width:0}.tiles.over{overflow-x:auto;scrollbar-width:none;margin:-8px 0;padding:8px 6px}.tiles::-webkit-scrollbar{display:none}
 .tile{width:64px;flex-shrink:0;display:flex;flex-direction:column;align-items:center;gap:4px;cursor:pointer}.tile.dim{opacity:.55}
@@ -119,3 +119,5 @@ body.clear,html.clear{background:transparent}
 .card .pic{width:44px;height:44px;border:1px solid #9c8a2c}.card h1{font-size:18px;font-weight:700}.card p{margin:2px 0 0;font-size:14px;color:#ece3c0}.card strong{color:#fff;font-weight:800}
 .card button{height:44px;border-radius:10px;background:#ececf1;border:none;color:#0d0d0f;font-size:15px;font-weight:700}
 @media (prefers-reduced-motion:reduce){.tcount.zero{animation:none}}
+.plain{font-size:13px;color:#c9c9d1;line-height:1.45}
+.custom #ccf{flex:0 0 72px;text-align:center}

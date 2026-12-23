@@ -123,3 +123,7 @@ body.clear,html.clear{background:transparent}
 .plain{font-size:13px;color:#c9c9d1;line-height:1.45}
 .custom #ccf{flex:0 0 72px;text-align:center}
 .ends{display:flex;flex-direction:column;gap:6px;flex-shrink:0}
+/* defeated effects: the look itself is written out in fxmenu.js, copied from the approved drawings */
+.fx,.fx *{box-sizing:revert}.fx{color-scheme:dark}.fx input[type=range]{accent-color:#ececf1;margin:0}
+.panel.fx{box-sizing:border-box;padding:16px;gap:12px}.panel>.swaps{flex-shrink:1;min-height:0;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#3a3a42 transparent}
+.skull{-webkit-touch-callout:none;touch-action:manipulation}

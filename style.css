@@ -126,4 +126,7 @@ body.clear,html.clear{background:transparent}
 /* defeated effects: the look itself is written out in fxmenu.js, copied from the approved drawings */
 .fx,.fx *{box-sizing:revert}.fx{color-scheme:dark}.fx input[type=range]{accent-color:#ececf1;margin:0}
 .skull{-webkit-touch-callout:none;touch-action:manipulation}
-.swap{position:relative;z-index:2}.swap.on{background:#3e8ef7;border-color:#3e8ef7;color:#0b0b0d}.swap+.die,.gm .die+.skull{margin-left:-4px}
+.swap{position:relative;z-index:2}.swap.on{background:#3e8ef7;border-color:#3e8ef7;color:#0b0b0d}
+.ebox .again{height:32px;padding:0 10px;margin:0 auto;border-radius:8px;border:1px solid #2c2c33;background:#1c1c21;color:#ececf1;font-size:12px;font-weight:600;white-space:nowrap}
+/* the GM's defeated line runs from the bottom left corner to the top edge, and stops just before the buttons, in the same place on every row */
+.gm .dead-line{width:calc(100% - 85px)}

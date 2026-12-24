@@ -43,3 +43,4 @@ table{width:100%;border-collapse:collapse;margin:14px 0;font-size:18px}th{backgr
 .fight{aspect-ratio:380/614}.again{text-align:center;margin:14px 0 0}.again button{font:italic 700 18px 'EB Garamond',Georgia,serif;color:#7a1c1e;background:none;border:0;padding:8px 14px;text-decoration:underline;cursor:pointer}
 
 .live.fx{aspect-ratio:380/692}@media(min-width:821px){#falls{align-items:start}#falls>div:first-child{padding-top:220px}}#falls{scroll-margin-top:24px}.hero p a{color:#f6dc95}
+.die{font-family:'EB Garamond',Georgia,serif;font-weight:700;font-size:1.14em;line-height:0;margin-right:.02em}.hero .lead b.up{color:#5fdc93}.hero .lead b.deck{display:block;margin-top:10px;font:700 clamp(29px,4.6vw,46px)/1.1 Cinzel,Georgia,serif;color:#f2cf4a}

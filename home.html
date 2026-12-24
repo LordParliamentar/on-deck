@@ -34,5 +34,6 @@
 <script>
 document.getElementById('copy').onclick=async e=>{const t=document.getElementById('link').textContent;try{await navigator.clipboard.writeText(t);e.target.textContent='Copied!'}catch{getSelection().selectAllChildren(document.getElementById('link'));e.target.textContent='Press Ctrl+C'}setTimeout(()=>{e.target.textContent='Copy'},2000)};
 document.getElementById('again').onclick=()=>{const f=document.querySelector('.fight');f.src=f.getAttribute('src')};
+addEventListener('message',e=>{const f=document.querySelector('.fx');if(e.source===f.contentWindow&&e.data?.onDeck==='effects')f.style.aspectRatio='380/'+Number(e.data.tall)});
 const v=document.querySelector('video');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)new IntersectionObserver(([x])=>{x.isIntersecting?v.play().catch(()=>{}):v.pause()},{threshold:.35}).observe(v);
 </script></body></html>

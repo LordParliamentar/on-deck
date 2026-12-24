@@ -41,3 +41,5 @@ table{width:100%;border-collapse:collapse;margin:14px 0;font-size:18px}th{backgr
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero .shot{transform:none}}
 .live{display:block;border:0;aspect-ratio:380/576;height:auto}.try{text-align:center;font-style:italic;font-weight:700;font-size:21px;color:#7a1c1e;margin:0 0 14px}.try::after{content:' ↓';font-style:normal}.try.first::after{content:none}.try.first::before{content:'↓ ';font-style:normal}
 .fight{aspect-ratio:380/614}.again{text-align:center;margin:14px 0 0}.again button{font:italic 700 18px 'EB Garamond',Georgia,serif;color:#7a1c1e;background:none;border:0;padding:8px 14px;text-decoration:underline;cursor:pointer}
+
+.live.fx{aspect-ratio:380/740}#falls{scroll-margin-top:24px}.hero p a{color:#f6dc95}

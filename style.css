@@ -126,3 +126,4 @@ body.clear,html.clear{background:transparent}
 /* defeated effects: the look itself is written out in fxmenu.js, copied from the approved drawings */
 .fx,.fx *{box-sizing:revert}.fx{color-scheme:dark}.fx input[type=range]{accent-color:#ececf1;margin:0}
 .skull{-webkit-touch-callout:none;touch-action:manipulation}
+.swap{position:relative;z-index:2}.swap.on{background:#3e8ef7;border-color:#3e8ef7;color:#0b0b0d}.swap+.die,.gm .die+.skull{margin-left:-4px}

@@ -10,7 +10,7 @@ A quick, quiet initiative tracker for [Owlbear Rodeo](https://owlbear.rodeo), by
 
 No hit points, no statuses, no tracking.
 
-[See it in action](https://lordparliamentar.github.io/on-deck/home.html) · [How to use it](https://lordparliamentar.github.io/on-deck/guide.html)
+[See it in action](https://parliamentar.net/owlbear/on-deck/) · [How to use it](https://lordparliamentar.github.io/on-deck/guide.html)
 
 **Install:** in Owlbear Rodeo, open Extensions, add a custom extension, and paste
 `https://lordparliamentar.github.io/on-deck/manifest.json`

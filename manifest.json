@@ -4,7 +4,7 @@
   "manifest_version": 1,
   "description": "A quick, quiet initiative tracker: add a whole fight in seconds, roll a 3D d20, and always know who's on deck.",
   "author": "Lord Parliamentar",
-  "homepage_url": "https://lordparliamentar.github.io/on-deck/home.html",
+  "homepage_url": "https://parliamentar.net/owlbear/on-deck/",
   "icon": "https://lordparliamentar.github.io/on-deck/icon.svg",
   "action": { "title": "On Deck", "icon": "https://lordparliamentar.github.io/on-deck/action.svg", "popover": "https://lordparliamentar.github.io/on-deck/index.html", "width": 380, "height": 674 },
   "background_url": "https://lordparliamentar.github.io/on-deck/background.html",
